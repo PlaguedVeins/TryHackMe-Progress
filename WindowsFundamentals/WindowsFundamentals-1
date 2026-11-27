@@ -1,0 +1,16 @@
+Basic overview of the desktop, including start menu/search box, task view, taskbar, toolbars, and notifications.
+
+Personalizing display settings and task bar settings.
+
+NTFS (New Technology File System) and its benefits over FAT32:
+ - Supports files larger than 4GB
+ - Setting of specific permissions on files and folders
+ - Folder and file compression
+ - Ecryption (EFS - Encryption File System)
+
+C:\Windows\System32
+
+User profiles - lusrmgr.msc
+
+User Account Control (UAC)
+

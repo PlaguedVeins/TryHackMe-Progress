@@ -12,3 +12,9 @@ Editing a GPO will open the Group Policy Management Editor. Here we can change p
 
 "GPOs are distributed to the network via a network share called SYSVOL, which is stored in the DC. All users in a domain should typically have access to this share over the network to sync their GPOs periodically. The SYSVOL share points by default to the C:\Windows\SYSVOL\sysvol\ directory on each of the DCs in our network."
 
+"Once a change has been made to any GPOs, it might take up to 2 hours for computers to catch up. If you want to force any particular computer to sync its GPOs immediately, you can always run the following command on the desired computer:"(powershell) 'gpupdate /force'
+
+Here we're tasked with creating a new GPO called Restrict Control Panel Access, and we'll enable "Prohibit access to Control Panel and PC settings"
+<img width="919" height="565" alt="image" src="https://github.com/user-attachments/assets/9ecbd576-3075-46c3-8832-bc8e3b6f5c45" />
+
+Now that it's been created, we can link/apply the GPO to the Management, Marketing, and Sales departments 

@@ -1,1 +1,26 @@
+'ver' - Show Windows version
+'set' - Show the Windows Path
+'systeminfo' and 'driverquery' - Pipe output to more: 'systeminfo | more'
+'cls' - Clear command line
 
+Network Configuration:
+'ipconfig' + 'ipconfig /all'
+'ping'
+'tracert'
+'nslookup'
+'netstat' - Displays current network connections and listening ports
+    -'netstat -abon'
+
+File and Disk Management:
+'cd' without parameters displays the current drive and directory
+'dir' lists child directories
+    - 'dir /a' - lists hidden and system files as well
+    - 'dir /s' - Displays files inthe current directory and all subdirectories
+'tree' visually represents the child directories and subdirectories
+'mkdir'
+'rmdir'
+'type | more' - lists file contents
+'copy'
+'move'
+'del' or 'erase'
+Wildcards such as * can be used: 'copy *.md C:\Markdown' will copy all .md files

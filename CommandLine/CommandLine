@@ -1,3 +1,4 @@
+Basic System Info:
 'ver' - Show Windows version
 'set' - Show the Windows Path
 'systeminfo' and 'driverquery' - Pipe output to more: 'systeminfo | more'
@@ -24,3 +25,6 @@ File and Disk Management:
 'move'
 'del' or 'erase'
 Wildcards such as * can be used: 'copy *.md C:\Markdown' will copy all .md files
+
+Task and Process Management:
+'tasklist' - Displays running processes

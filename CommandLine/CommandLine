@@ -28,3 +28,15 @@ Wildcards such as * can be used: 'copy *.md C:\Markdown' will copy all .md files
 
 Task and Process Management:
 'tasklist' - Displays running processes
+'taskkill /PID <pid>' kills the specified process
+
+Device Health:
+'driverquery' checks the file system and disk volumes for errors and bad sectors
+'chkdsk'
+'sfc /scannow' scans system files for corruption and repairs them if possible
+'shutdown'
+    - /s - closes programs controlled
+    - /r - restarts the computer
+    - /a - aborts a pending shutdown
+
+

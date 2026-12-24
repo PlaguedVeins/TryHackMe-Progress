@@ -1,1 +1,8 @@
+Powershell commands are known as cmdlets ("command-lets"). 
+cmdlets folow a verb-noun naming convention. I.E. Get-Content, Set-Location
 
+We can list all with 'Get-Command'
+
+Get-Command -CommandType "Function" - filters down to functions
+
+Get-Help for help on a cmdlet: 'Get-Help Get-Date'
